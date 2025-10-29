@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>KIT Navi Autofocus — 設定</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 15px;
+            background-color: #e8f5e9;
+            width: 220px;
+        }
+        .row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        .label-text {
+            color: #1b5e20;
+            font-size: 13px;
+            line-height: 1.2;
+            max-width: 140px;
+        }
+        button {
+            background-color: #388e3c;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+            width: 100%;
+        }
+        button:hover { background-color: #2c6e28; }
+        .small-note { font-size: 12px; color: #145214; margin-top: -6px; margin-bottom: 8px; }
+
+        /* Toggle switch styles */
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 44px;
+            height: 24px;
+        }
+        .switch input { opacity: 0; width: 0; height: 0; }
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-color: #ccc;
+            transition: .2s;
+            border-radius: 24px;
+        }
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 18px;
+            width: 18px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: .2s;
+            border-radius: 50%;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+        }
+        .switch input:checked + .slider { background-color: #388e3c; }
+        .switch input:checked + .slider:before { transform: translateX(20px); }
+
+    </style>
+</head>
+<body>
+
+    <div class="row">
+        <div class="label-text">エラーページからログインページへリダイレクト</div>
+        <label class="switch"><input type="checkbox" id="redirect"><span class="slider"></span></label>
+    </div>
+
+    <div class="row">
+        <div class="label-text">ログイン画面でログインボタンにフォーカス</div>
+        <label class="switch"><input type="checkbox" id="login_focus"><span class="slider"></span></label>
+    </div>
+
+    <div class="row">
+        <div class="label-text">学生ポータルでKITナビボタンにフォーカス</div>
+        <label class="switch"><input type="checkbox" id="kitnavi_focus"><span class="slider"></span></label>
+    </div>
+
+    <div class="row">
+        <div>
+            <div class="label-text">PC表示モードを強制</div>
+            <div class="small-note">※ 上のページでPC表示を強制します</div>
+        </div>
+        <label class="switch"><input type="checkbox" id="force_pc_mode"><span class="slider"></span></label>
+    </div>
+
+    <button id="saveAndCloseButton">設定を保存して閉じる</button>
+
+    <script src="popup.js"></script>
+</body>
+</html>
