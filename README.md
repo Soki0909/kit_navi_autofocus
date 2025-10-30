@@ -29,7 +29,7 @@
 ```powershell
 # PowerShell 例
 git clone https://github.com/Soki0909/kit_navi_autofocus
-cd think_before_ai
+cd kit_navi_autofocus
 ```
 
 2. Chrome（または Chromium ベースのブラウザ）で拡張機能ページを開きます。
