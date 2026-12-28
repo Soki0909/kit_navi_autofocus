@@ -62,3 +62,7 @@ cd kit_navi_autofocus
 - `content.js` — ページ上で動作するメインのスクリプト。`chrome.storage.sync` から設定を読み、該当機能を実行します。
 - `popup.html` — 設定用ポップアップの HTML（トグルスイッチ UI）
 - `popup.js` — ポップアップの UI と `chrome.storage.sync` の読み書き、保存後にタブをリロードしてポップアップを閉じる処理を実装。
+
+## ライセンス
+
+[MIT License](LICENSE)
